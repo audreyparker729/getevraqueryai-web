@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://getevraqueryai.com/sitemap.xml
